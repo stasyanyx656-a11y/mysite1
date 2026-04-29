@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Карта</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="map.html">Карта</a>
+    <a href="form.html">Форма</a>
+    <a href="media.html">Медіа</a>
+</nav>
+
+<h1>Карта</h1>
+<h2>Навігаційна карта</h2>
+
+<img src="img/map.jpg" usemap="#navmap" width="400">
+
+<map name="navmap">
+    <area shape="rect" coords="0,0,100,100" href="index.html">
+    <area shape="rect" coords="100,0,200,100" href="form.html">
+    <area shape="rect" coords="0,100,100,200" href="media.html">
+</map>
+<h2>Google Map</h2>
+
+<iframe 
+src="https://www.google.com/maps?q=Луцьк&output=embed"
+width="500" height="300">
+</iframe>
+</body>
+</html>
